@@ -22,7 +22,14 @@ const userSchema = new mongoose.Schema(
     },
     department: {
       type: String
-    }
+    },
+    leaveBalance: {
+      annual: { type: Number, default: 20 },
+      sick: { type: Number, default: 10 },
+      personal: { type: Number, default: 5 }
+    },
+    birthDate: { type: Date },
+    joiningDate: { type: Date }
   },
   {
     timestamps: true
